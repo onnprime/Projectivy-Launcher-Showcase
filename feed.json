@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Showcase Test 1",
+    "author": "KROME",
+    "tags": ["gaming"],
+    "url_img": "https://raw.githubusercontent.com/onnprime/Projectivy-Launcher-Showcase/main/gaming.jpg"
+  },
+  {
+    "title": "Showcase Test 2",
+    "author": "KROME",
+    "tags": ["anime"],
+    "url_img": "https://raw.githubusercontent.com/onnprime/Projectivy-Launcher-Showcase/main/anime.jpg"
+  }
+]
